@@ -1,5 +1,7 @@
 # Kalanos Dataset Audit for GitHub Actions
 
+> Part of the Kalanos ecosystem. [Get Kalanos Grader →](https://github.com/KalanosAI/kalanos)
+
 **Audit robot recordings in your existing CI pipeline, before the next training run.**
 
 Run the open-source [Kalanos grader](https://github.com/KalanosAI/kalanos) on files already available to your runner. Produce a fresh JSON audit and fail the workflow when episodes are blocked, need review, or lack required evidence.
